@@ -764,7 +764,7 @@ function App() {
             <div className="timeline-row">
 
               <span className="timeline-date">
-                MAY 2026 — PRESENT
+                APR 2025 — PRESENT
               </span>
 
 
@@ -799,7 +799,7 @@ function App() {
             <div className="timeline-row">
 
               <span className="timeline-date">
-                APR 2025 — MAR 2026
+                MAY 2024 — JUL 2024
               </span>
 
 
